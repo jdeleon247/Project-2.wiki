@@ -5,3 +5,6 @@ Welcome to the Project-2 wiki!
 
 ## Check if group exists:
 10/26/20: https://stackoverflow.com/questions/29073210/how-to-check-if-a-group-exists-and-add-if-it-doesnt-in-linux-shell-script
+
+## Use parameters and command line options:
+10/27/20: http://linuxcommand.org/lc3_wss0120.php
