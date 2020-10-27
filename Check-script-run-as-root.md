@@ -1,1 +1,0 @@
-https://askubuntu.com/questions/15853/how-can-a-script-check-if-its-being-run-as-root
