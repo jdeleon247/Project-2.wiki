@@ -14,3 +14,6 @@ Welcome to the Project-2 wiki!
 
 ## Check if a user exists:
 10/27/20: https://stackoverflow.com/questions/14810684/check-whether-a-user-exists
+
+## Make user change password at next login
+10/28/20: https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/
