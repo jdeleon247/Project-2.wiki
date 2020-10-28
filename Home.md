@@ -8,3 +8,6 @@ Welcome to the Project-2 wiki!
 
 ## Use parameters and command line options:
 10/27/20: http://linuxcommand.org/lc3_wss0120.php
+
+## Check if a user exists:
+10/27/20: https://stackoverflow.com/questions/14810684/check-whether-a-user-exists
