@@ -17,3 +17,6 @@ Welcome to the Project-2 wiki!
 
 ## Make user change password at next login
 10/28/20: https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/
+
+## Run several commands as user and then go back to root
+10/28/20: https://unix.stackexchange.com/questions/230402/bash-root-to-user-best-in-same-or-separate-script
