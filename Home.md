@@ -9,5 +9,8 @@ Welcome to the Project-2 wiki!
 ## Use parameters and command line options:
 10/27/20: http://linuxcommand.org/lc3_wss0120.php
 
+## Create random password:
+10/27/20: https://www.howtogeek.com/howto/30184/10-ways-to-generate-a-random-password-from-the-command-line/
+
 ## Check if a user exists:
 10/27/20: https://stackoverflow.com/questions/14810684/check-whether-a-user-exists
